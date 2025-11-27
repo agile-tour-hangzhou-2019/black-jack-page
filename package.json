@@ -21,7 +21,7 @@
   "devDependencies": {
       "@vue/cli-plugin-babel": "^3.12.1",
       "@vue/cli-plugin-eslint": "^3.12.1",
-      "@vue/cli-service": "^3.12.1",
+      "@vue/cli-service": "^5.0.9",
       "babel-eslint": "^10.0.3",
       "cypress": "^3.7.0",
       "cypress-cucumber-preprocessor": "^1.16.2",
